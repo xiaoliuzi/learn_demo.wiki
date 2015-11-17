@@ -4,7 +4,7 @@ To creat the simple Echo Client/Server program, which is the same as "Hello Worl
 
 
 - [x] node.js
--[] nginx
--[] skynet
--[] libcurl
--[] luvit
+- [ ] nginx
+- [ ] skynet
+- [ ] libcurl
+- [ ] luvit

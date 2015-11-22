@@ -5,11 +5,11 @@ To creat the simple Echo Client/Server program, which is the same as "Hello Worl
 
 - [x] node.js
 - [x] 通过nodejs,重点看libuv
-- [ ] nginx
-- [ ] 通过nginx,重点看http部分
+- [x] nginx
+- [x] 通过nginx,重点看http部分
 - [ ] skynet
 - [ ] 通过skynet,重点看多线程和lua部分
-- [ ] libcurl
+- [x] libcurl
 - [ ] luvit
 - [x] libuv
 - [ ] mongoose
